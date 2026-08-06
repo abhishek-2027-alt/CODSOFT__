@@ -1,4 +1,4 @@
-# CODSOFT__
+# SALES PREDICTION SYSTEM__
 Introduction:-
 
 This project focuses on Sales Prediction using Machine Learning in Python. By analyzing advertising data across multiple channels (TV, Radio, Newspaper), the model helps forecast future sales. The insights can guide businesses in optimizing advertising expenditure, choosing the right platforms, and understanding which factors influence sales the most.
